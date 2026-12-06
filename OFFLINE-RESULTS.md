@@ -1,0 +1,1 @@
+JSON parsed; all connection endpoints exist; Code node JavaScript syntax checked; 8 mocked assertions passed (validation, classification, escalation, vector ranking, fallback and error ticket). These are not n8n integration tests.

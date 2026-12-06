@@ -1,0 +1,26 @@
+[
+  {
+    "id": "shipping",
+    "text": "Standard shipping takes 3–5 business days after dispatch. Express shipping takes 1–2 business days after dispatch. Delivery estimates are not guarantees. Support cannot access live tracking in this demo."
+  },
+  {
+    "id": "returns",
+    "text": "Unused items in original packaging can be returned within 30 days of delivery. Damaged or incorrect items should be reported to support. Do not send payment card details."
+  },
+  {
+    "id": "refunds",
+    "text": "Approved refunds are issued to the original payment method within 5–10 business days after return inspection. No refund can be issued by this demo."
+  },
+  {
+    "id": "products",
+    "text": "NovaStore sells Nova Buds ($49), Nova Keyboard ($79), and Nova Stand ($29). Prices are fictional USD demo prices. Stock availability is not available."
+  },
+  {
+    "id": "orders",
+    "text": "For order status, ask for the order reference only. Do not request passwords, full card numbers or identity documents. Live order lookup and cancellation are unavailable in this demo."
+  },
+  {
+    "id": "support",
+    "text": "Support hours are Monday–Friday, 09:00–17:00 UTC. Escalate requests for a human, suspected fraud, damaged items, disputes and unresolved account access. Escalation creates a simulated ticket only."
+  }
+]

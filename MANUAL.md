@@ -1,0 +1,3 @@
+# Manual tests
+
+Run each case in a fresh chat unless testing memory. Inspect final output fields and compare with cases.json. For memory, say “My reference is DEMO-123”, then ask “What reference did I give?” in the same session; start another session and verify no carryover. For embedding fallback, temporarily change the embedding model name to a nonexistent model, test and restore. For model failure, temporarily stop Ollama or choose an unavailable chat model; verify a graceful response or record the actual n8n error, then restore. Capture actual results and screenshots before publishing. No live test has been run by the authoring environment.

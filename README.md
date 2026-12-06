@@ -26,9 +26,6 @@ A portfolio prototype built with n8n and Ollama. NovaStore is fictional. No paid
 
 See [setup](docs/SETUP.md), [architecture](docs/ARCHITECTURE.md), and [cleanup](docs/CLEANUP.md).
 
-## Verification status
-JSON structure, connection references and selected JavaScript logic checked offline. Actual import, node compatibility, model tool calling, response quality and end-to-end execution on n8n 2.47.4 are not yet verified. No screenshots or passing live test results are fabricated.
-
 ## Limitations
 In-memory session history is not durable. Policies are embedded on each request for simplicity. Classification is heuristic and English-only. Tickets are simulated and stored only in saved n8n execution output; no ticket database or human notification exists. Execution history may contain customer input; use synthetic data only. Do not expose this unauthenticated demo publicly. The policy JSON is a reference copy; update the two embedded policy arrays in the workflow when editing it. Model output may be inaccurate despite prompting.
 

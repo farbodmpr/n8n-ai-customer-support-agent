@@ -34,6 +34,32 @@ In-memory session history is not durable. Policies are embedded on each request 
 
 ---
 
+## Project Validation
+
+The core workflow has been successfully
+executed and manually tested in a local
+n8n and Ollama environment.
+
+Validated capabilities include:
+
+- Automatic workflow execution
+- Local AI response generation
+- RAG-based knowledge retrieval
+- Customer request classification
+- Simulated human escalation
+- Unknown information handling
+
+### Test Documentation
+
+- [Local Integration Test Results](tests/LOCAL-TEST-RESULTS.md)
+- [Offline Test Results](tests/OFFLINE-RESULTS.md)
+- [Manual Testing Guide](tests/MANUAL.md)
+- [Test Cases](tests/cases.json)
+
+The project is a functional, locally tested
+portfolio prototype with no paid API
+dependencies.
+
 ## Project Screenshots
 
 ### 1. Workflow Architecture

@@ -1,5 +1,13 @@
 # NovaStore — Local AI Customer Support Agent
 
+![n8n](https://img.shields.io/badge/n8n-Workflow_Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-Local_AI-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen_2.5-3B-615CED?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-Local_Deployment-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Knowledge_Retrieval-16A34A?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)
+![Cost](https://img.shields.io/badge/Cost-Free-success?style=for-the-badge)
+
 A portfolio prototype built with n8n and Ollama. NovaStore is fictional. No paid API, external backend, or live customer integration is required.
 
 ## Features
@@ -23,3 +31,31 @@ JSON structure, connection references and selected JavaScript logic checked offl
 
 ## Limitations
 In-memory session history is not durable. Policies are embedded on each request for simplicity. Classification is heuristic and English-only. Tickets are simulated and stored only in saved n8n execution output; no ticket database or human notification exists. Execution history may contain customer input; use synthetic data only. Do not expose this unauthenticated demo publicly. The policy JSON is a reference copy; update the two embedded policy arrays in the workflow when editing it. Model output may be inaccurate despite prompting.
+
+---
+
+## Project Screenshots
+
+### 1. Workflow Architecture
+
+Complete n8n workflow showing the AI agent, input validation, knowledge retrieval, conversational memory, and response processing.
+
+![Workflow Architecture](screenshots/workflow-overview.png)
+
+### 2. Customer Support Conversation
+
+Example of a customer interacting with the locally hosted AI support agent.
+
+![Customer Support Chat](screenshots/customer-chat.png)
+
+### 3. RAG Knowledge Retrieval
+
+Retrieval of relevant company policies from the knowledge base using local embeddings.
+
+![RAG Retrieval](screenshots/rag-retrieval.png)
+
+### 4. Successful Workflow Execution
+
+Successful end-to-end execution of the automated customer support workflow.
+
+![Successful Execution](screenshots/successful-execution.png)
